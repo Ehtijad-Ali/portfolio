@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almeen - Data Scientist & AI Engineer</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <!-- Background Video -->
+    <video class="video-background" autoplay muted loop>
+        <source src="https://raw.githubusercontent.com/Ehtijad-Ali/videos/main/video1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="video-overlay"></div>
+    
+    <!-- Music Player -->
+    <div class="music-player">
+        <div class="music-toggle" id="musicToggle">
+            <i class="fas fa-music text-white"></i>
+        </div>
+        <div class="music-info">Ambient Tech Music</div>
+        <audio id="backgroundMusic" loop>
+            <source src="https://raw.githubusercontent.com/Ehtijad-Ali/videos/main/music.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glassmorphism px-6 py-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-gradient floating-text">A</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certificates" class="nav-link">Certificates</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button id="darkModeToggle" class="p-2 rounded-full glassmorphism">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#contact" class="hidden md:block px-4 py-2 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full hover:shadow-lg hover:shadow-cyan-500/50 transition-all">
+                    Contact Me
+                </a>
+                <button id="mobileMenuToggle" class="md:hidden">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
+            <a href="#home" class="block py-2 nav-link">Home</a>
+            <a href="#about" class="block py-2 nav-link">About</a>
+            <a href="#experience" class="block py-2 nav-link">Experience</a>
+            <a href="#education" class="block py-2 nav-link">Education</a>
+            <a href="#skills" class="block py-2 nav-link">Skills</a>
+            <a href="#projects" class="block py-2 nav-link">Projects</a>
+            <a href="#certificates" class="block py-2 nav-link">Certificates</a>
+            <a href="#contact" class="block py-2 nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative">
+        <div class="hero-bg">
+            <div class="particles"></div>
+        </div>
+        <div class="container mx-auto px-6 z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="profile-container">
+                        <div class="profile-glow"></div>
+                        <img src="https://i.ibb.co/RWGBGMc/profile1.jpg" alt="Almeen" class="profile-pic" id="profilePic">
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12 text-center md:text-left" data-aos="fade-left" data-aos-duration="1000">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 animated-title">
+                        Hi, I'm <span class="text-gradient">Almeen</span>
+                    </h1>
+                    <div class="typewriter text-xl md:text-2xl mb-8" data-aos="fade-up" data-aos-delay="200">
+                        Data Scientist | AI Engineer | Deep Learning Engineer
+                    </div>
+                    <p class="text-lg md:text-xl mb-10 max-w-2xl opacity-80 floating" data-aos="fade-up" data-aos-delay="400">
+                        Building intelligent systems that make data more meaningful and impactful
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start" data-aos="fade-up" data-aos-delay="600">
+                        <a href="#projects" class="px-8 py-3 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full hover:shadow-lg hover:shadow-cyan-500/50 transition-all floating">
+                            View Projects
+                        </a>
+                        <a href="#contact" class="px-8 py-3 glassmorphism rounded-full hover:shadow-lg hover:shadow-cyan-500/50 transition-all floating">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gradient animated-title" data-aos="fade-up">
+                <i class="fas fa-user text-cyan-400 mr-3 icon-animation"></i>About Me
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <div class="glassmorphism p-8 rounded-2xl">
+                        <h3 class="text-2xl font-semibold mb-4 floating-text">
+                            <i class="fas fa-brain text-purple-500 mr-2 icon-animation"></i>Passionate AI Engineer
+                        </h3>
+                        <p class="mb-4">
+                            I'm a passionate Data Scientist and AI Engineer specializing in Deep Learning, Computer Vision, and Generative AI. I love building intelligent systems that make data more meaningful and impactful.
+                        </p>
+                        <p class="mb-4">
+                            Currently working at the IT Directorate, Gilgit, where I focus on machine learning, computer vision, NLP, and generative AI projects that solve real-world problems.
+                        </p>
+                        <div class="flex flex-wrap gap-3 mt-6">
+                            <span class="px-3 py-1 glassmorphism rounded-full text-sm floating">
+                                <i class="fas fa-brain text-purple-500 mr-2"></i>Deep Learning
+                            </span>
+                            <span class="px-3 py-1 glassmorphism rounded-full text-sm floating">
+                                <i class="fas fa-eye text-blue-500 mr-2"></i>Computer Vision
+                            </span>
+                            <span class="px-3 py-1 glassmorphism rounded-full text-sm floating">
+                                <i class="fas fa-robot text-pink-500 mr-2"></i>Agentic AI
+                            </span>
+                            <span class="px-3 py-1 glassmorphism rounded-full text-sm floating">
+                                <i class="fas fa-chart-line text-green-500 mr-2"></i>Data Science
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="glassmorphism p-6 rounded-xl text-center hover:scale-105 transition-transform floating">
+                            <i class="fas fa-project-diagram text-4xl text-green-500 mb-3 icon-animation"></i>
+                            <h4 class="font-semibold">20+ Github Projects Repos</h4>
+                        </div>
+                        <div class="glassmorphism p-6 rounded-xl text-center hover:scale-105 transition-transform floating">
+                            <i class="fas fa-certificate text-4xl text-brown-500 mb-3 icon-animation"></i>
+                            <h4 class="font-semibold">10+ Professional Certificates</h4>
+                        </div>
+                        <div class="glassmorphism p-6 rounded-xl text-center hover:scale-105 transition-transform floating">
+                            <i class="fas fa-code text-4xl text-cyan-500 mb-3 icon-animation"></i>
+                            <h4 class="font-semibold">5+ Languages</h4>
+                        </div>
+                        <div class="glassmorphism p-6 rounded-xl text-center hover:scale-105 transition-transform floating">
+                            <i class="fas fa-users text-4xl text-blue-500 mb-3 icon-animation"></i>
+                            <h4 class="font-semibold">Happy Clients</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Experience Section -->
+    <section id="experience" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gradient animated-title" data-aos="fade-up">
+                <i class="fas fa-briefcase text-red-500 mr-3 icon-animation"></i>Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="content">
+                        <div class="date-badge">2023 - Present</div>
+                        <h3 class="text-xl font-semibold text-cyan-400 mb-2">
+                            <i class="fas fa-building text-blue-500 mr-2"></i>Intern at GB IT Directorate Gilgit
+                        </h3>
+                        <h4 class="text-lg mb-3">
+                            <i class="fas fa-brain text-purple-500 mr-2"></i>Deep learning Engineer
+                        </h4>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Developed and deploy CNN based computer vision models using OpenCV improving quality control by detecting accuracy.</li>
+                            <li>Integrated NLP and voice recognition features into internal tool with Hugging Face, LangChain and openAI APIs.</li>
+                            <li>Collaborated with cross-functional team to design and implement scalable AI pipelines, reducing deployment time by 30%.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="content">
+                        <div class="date-badge">JUNE 2024 - DEC 2025</div>
+                        <h3 class="text-xl font-semibold text-cyan-400 mb-2">
+                            <i class="fas fa-graduation-cap text-yellow-500 mr-2"></i>AI and Data science Trainee
+                        </h3>
+                        <h4 class="text-lg mb-3">
+                            <i class="fas fa-university text-blue-500 mr-2"></i>NUST
+                        </h4>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Completed 750+ hours of intensive training combining theory, hands-on labs, and real-world AI application.</li>
+                            <li>Built machine learning and data analysis projects using TensorFlow, Pandas and Tableau.</li>
+                            <li>Applied deep learning and model evaluation techniques in practical deployment scenarios.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Education Section -->
+    <section id="education" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gradient animated-title" data-aos="fade-up">
+                <i class="fas fa-graduation-cap text-yellow-500 mr-3 icon-animation"></i>Education
+            </h2>
+            <div class="timeline">
+                <div class="timeline-container left" data-aos="fade-right">
+                    <div class="content">
+                        <div class="date-badge">2021 - 2023</div>
+                        <h3 class="text-xl font-semibold text-cyan-400 mb-2">
+                            <i class="fas fa-university text-blue-500 mr-2"></i>Bachelor of Computer Science
+                        </h3>
+                        <h4 class="text-lg mb-3">
+                            <i class="fas fa-map-marker-alt text-yellow-500 mr-2"></i>Karakoram International University, Gilgit
+                        </h4>
+                        <p class="mb-2">September 2025 - 2029 September </p>
+                        <p>GPA: 3.8 / 4.0</p>
+                    </div>
+                </div>
+                <div class="timeline-container right" data-aos="fade-left">
+                    <div class="content">
+                        <div class="date-badge">2021 - 2023</div>
+                        <h3 class="text-xl font-semibold text-cyan-400 mb-2">
+                            <i class="fas fa-school text-green-500 mr-2"></i>Intermediate in Computer Science
+                        </h3>
+                        <h4 class="text-lg mb-3">
+                            <i class="fas fa-map-marker-alt text-yellow-500 mr-2"></i>The Learning Academy College Danyore, Gilgit
+                        </h4>
+                        <p class="mb-2">May 2021 - May 2023</p>
+                        <p>Marks: 828 / 1100</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gradient animated-title" data-aos="fade-up">
+                <i class="fas fa-cogs text-purple-500 mr-3 icon-animation"></i>Technical Skills
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="skill-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-semibold mb-4 text-cyan-400 floating-text">
+                        <i class="fas fa-code text-cyan-500 mr-2 icon-animation"></i>Programming
+                    </h3>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Python</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>SQL</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-semibold mb-4 text-cyan-400 floating-text">
+                        <i class="fas fa-brain text-purple-500 mr-2 icon-animation"></i>AI & ML Frameworks
+                    </h3>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>TensorFlow</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>PyTorch</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Scikit-learn</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-xl font-semibold mb-4 text-cyan-400 floating-text">
+                        <i class="fas fa-database text-orange-500 mr-2 icon-animation"></i>Data Tools
+                    </h3>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Pandas</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>NumPy</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Tableau</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="text-xl font-semibold mb-4 text-cyan-400 floating-text">
+                        <i class="fas fa-star text-yellow-500 mr-2 icon-animation"></i>Specializations
+                    </h3>
+                    <div class="space-y-2">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>NLP</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Computer Vision</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Deep Learning</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Generative AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gradient animated-title" data-aos="fade-up">
+                <i class="fas fa-project-diagram text-green-500 mr-3 icon-animation"></i>Featured Projects
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card glassmorphism rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://i.ibb.co/WvGrwSVr/body-posture-detecton.png" alt="Real Time Full Body Posture Detection" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 floating-text">
+                            <i class="fas fa-user-shield text-red-500 mr-2"></i>Real Time Full Body Posture Detection
+                        </h3>
+                        <p class="mb-4 opacity-80">Advanced AI system for real-time detection and analysis of full body posture with high accuracy.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">Computer Vision</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">OpenCV</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">Python</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/Almeen685" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fab fa-github mr-1"></i>GitHub
+                            </a>
+                            <a href="https://github.com/Almeen685" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fas fa-external-link-alt mr-1"></i>Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card glassmorphism rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://i.ibb.co/6RXCZ6DF/topical-chatbot.jpg" alt="Topical Chatbot" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 floating-text">
+                            <i class="fas fa-robot text-purple-500 mr-2"></i>Topical Chatbot
+                        </h3>
+                        <p class="mb-4 opacity-80">Intelligent conversational AI system specialized in topic-specific responses and natural language understanding.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">NLP</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">Machine Learning</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">Python</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/Almeen685" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fab fa-github mr-1"></i>GitHub
+                            </a>
+                            <a href="https://github.com/Almeen685/NLP_Topical_Chatbot5" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fas fa-external-link-alt mr-1"></i>Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card glassmorphism rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://i.ibb.co/Q751h4wc/road-safty.webp" alt="Road Safety Detection" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 floating-text">
+                            <i class="fas fa-road text-green-500 mr-2"></i>Road Safety Detection
+                        </h3>
+                        <p class="mb-4 opacity-80">YOLOv4-based detection of turns and landslides for road safety monitoring in Gilgit region.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">YOLOv4</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">Computer Vision</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">Python</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/Almeen685" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fab fa-github mr-1"></i>GitHub
+                            </a>
+                            <a href="https://github.com/Almeen685/Object-Detection" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fas fa-external-link-alt mr-1"></i>Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="project-card glassmorphism rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://i.ibb.co/bgXkdnZc/data-mining.png" alt="Data Mining with MySQL" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 floating-text">
+                            <i class="fas fa-database text-orange-500 mr-2"></i>Data Mining with MySQL
+                        </h3>
+                        <p class="mb-4 opacity-80">Advanced data mining project implementing pattern recognition and predictive analytics using MySQL database.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">Data Mining</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">MySQL</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">Analytics</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/Almeen685" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fab fa-github mr-1"></i>GitHub
+                            </a>
+                            <a href="https://github.com/Almeen685/Data-Mining-by-using-MySQL" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fas fa-external-link-alt mr-1"></i>Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="project-card glassmorphism rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="500">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://i.ibb.co/zWF6VyFt/face-mask.png" alt="Face Mask Detection" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 floating-text">
+                            <i class="fas fa-head-side-mask text-purple-500 mr-2"></i>Face Mask Detection
+                        </h3>
+                        <p class="mb-4 opacity-80">Real-time mask detection using ResNet architecture with 98% accuracy for public safety monitoring.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">ResNet</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">OpenCV</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">PyTorch</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/Almeen685" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fab fa-github mr-1"></i>GitHub
+                            </a>
+                            <a href="https://github.com/Almeen685" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fas fa-external-link-alt mr-1"></i>Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="project-card glassmorphism rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="600">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://i.ibb.co/hxFYjs0N/smiley-2979107-1920.jpg" alt="Expression Classification" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 floating-text">
+                            <i class="fas fa-smile text-yellow-500 mr-2"></i>Expression Classification
+                        </h3>
+                        <p class="mb-4 opacity-80">CNN-based system using VGG16 achieving 91% accuracy on ExpW dataset for facial expression recognition.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">CNN</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">VGG16</span>
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-xs">TensorFlow</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/Almeen685" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fab fa-github mr-1"></i>GitHub
+                            </a>
+                            <a href="https://github.com/Almeen685/Facial_Recognition_Using_CNN" target="_blank" class="text-cyan-400 hover:text-cyan-300">
+                                <i class="fas fa-external-link-alt mr-1"></i>Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Certificates Section -->
+    <section id="certificates" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gradient animated-title" data-aos="fade-up">
+                <i class="fas fa-certificate text-brown-500 mr-3 icon-animation"></i>Certificates & Achievements
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="certificate-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="100" data-certificate="nust">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-graduation-cap text-3xl text-blue-600 mr-3 icon-animation"></i>
+                        <h3 class="text-lg font-semibold floating-text">NUST Certificate</h3>
+                    </div>
+                    <p class="opacity-80">AI and Data Science Training Certificate from NUST</p>
+                </div>
+                
+                <div class="certificate-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="200" data-certificate="data-science">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-database text-3xl text-blue-500 mr-3 icon-animation"></i>
+                        <h3 class="text-lg font-semibold floating-text">Introduction to Data Science</h3>
+                    </div>
+                    <p class="opacity-80">Cisco Networking Academy</p>
+                </div>
+                
+                <div class="certificate-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="300" data-certificate="python-essentials-1">
+                    <div class="flex items-center mb-4">
+                        <i class="fab fa-python text-3xl text-yellow-500 mr-3 icon-animation"></i>
+                        <h3 class="text-lg font-semibold floating-text">Python Essentials 1</h3>
+                    </div>
+                    <p class="opacity-80">Cisco Networking Academy</p>
+                </div>
+                
+                <div class="certificate-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="400" data-certificate="python-essentials-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fab fa-python text-3xl text-green-500 mr-3 icon-animation"></i>
+                        <h3 class="text-lg font-semibold floating-text">Python Essentials 2</h3>
+                    </div>
+                    <p class="opacity-80">Cisco Networking Academy</p>
+                </div>
+                
+                <div class="certificate-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="500" data-certificate="natural-processing">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-language text-3xl text-orange-500 mr-3 icon-animation"></i>
+                        <h3 class="text-lg font-semibold floating-text">Natural Language Processing</h3>
+                    </div>
+                    <p class="opacity-80">Cisco Networking Academy</p>
+                </div>
+                
+                <div class="certificate-card glassmorphism p-6 rounded-xl" data-aos="fade-up" data-aos-delay="600" data-certificate="aws">
+                    <div class="flex items-center mb-4">
+                        <i class="fab fa-aws text-3xl text-orange-600 mr-3 icon-animation"></i>
+                        <h3 class="text-lg font-semibold floating-text">AWS Cloud Practitioner</h3>
+                    </div>
+                    <p class="opacity-80">Amazon Web Services Certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gradient animated-title" data-aos="fade-up">
+                <i class="fas fa-envelope text-red-500 mr-3 icon-animation"></i>Get In Touch
+            </h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold mb-6 floating-text">Let's Connect</h3>
+                    <p class="mb-8 opacity-80">
+                        I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, feel free to reach out!
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <a href="mailto:almeenzahra18@gmail.com" class="flex items-center">
+                                <i class="fas fa-envelope text-3xl email mr-4 icon-animation"></i>
+                                <span>almeenzahra18@gmail.com</span>
+                            </a>
+                        </div>
+                        <div class="flex items-center">
+                            <a href="tel:+923000000000" class="flex items-center">
+                                <i class="fas fa-phone text-3xl phone mr-4 icon-animation"></i>
+                                <span>+92 3109402294</span>
+                            </a>
+                        </div>
+                        <div class="flex items-center">
+                            <a href="https://maps.google.com/?q=Gilgit,Pakistan" target="_blank" class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-3xl location mr-4 icon-animation"></i>
+                                <span>Rahimabad, Gilgit, Pakistan</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4 mt-8">
+                        <a href="https://www.fiverr.com/almeen_123" target="_blank" class="social-icon text-3xl linkedin">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Almeen685" target="_blank" class="social-icon text-3xl github">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.fiverr.com/sellers/almeen_123/edit" target="_blank" class="social-icon text-3xl fiverr">
+                            <i class="fab fa-fiverr"></i>
+                        </a>
+                        <a href="https://tableau.com" target="_blank" class="social-icon text-3xl tableau">
+                            <i class="fas fa-chart-bar"></i>
+                        </a>
+                        <a href="https://huggingface.co/Almeen" target="_blank" class="social-icon text-3xl huggingface">
+                            <i class="fas fa-robot"></i>
+                        </a>
+                        <a href="https://www.kaggle.com/almeenbatool" target="_blank" class="social-icon text-3xl kaggle">
+                            <i class="fas fa-brain"></i>
+                        </a>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <form id="contactForm" class="contact-form p-8 rounded-xl">
+                        <div class="mb-6">
+                            <label class="block mb-2">
+                                <i class="fas fa-user text-cyan-400 mr-2"></i>Name
+                            </label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-400" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block mb-2">
+                                <i class="fas fa-envelope text-cyan-400 mr-2"></i>Email
+                            </label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-400" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block mb-2">
+                                <i class="fas fa-comment text-cyan-400 mr-2"></i>Message
+                            </label>
+                            <textarea rows="5" class="w-full px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-400" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-lg hover:shadow-lg hover:shadow-cyan-500/50 transition-all floating">
+                            <i class="fas fa-paper-plane mr-2"></i>Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="py-8 glassmorphism">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Almeen. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Certificate Modal -->
+    <div id="certificateModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="certificateImage">
+    </div>
+    
+    <!-- Chatbot -->
+    <div class="chatbot">
+        <button id="chatbotToggle" class="w-14 h-14 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full flex items-center justify-center text-white shadow-lg hover:shadow-cyan-500/50 transition-all floating">
+            <i class="fas fa-comments text-xl"></i>
+        </button>
+        <div class="chatbot-window">
+            <div class="chatbot-header">
+                <i class="fas fa-robot mr-2"></i>AI Assistant
+            </div>
+            <div class="chatbot-messages" id="chatMessages">
+                <div class="mb-3">
+                    <div class="inline-block px-4 py-2 bg-cyan-500/20 rounded-lg">
+                        Hi! I'm Almeen's AI assistant. How can I help you today?
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button id="chatSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Custom JavaScript -->
+    <script src="scripts.js"></script>
+</body>
+</html>
